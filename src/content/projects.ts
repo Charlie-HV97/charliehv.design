@@ -15,6 +15,17 @@ export interface Project {
 
 export const featuredProjects: Project[] = [
   {
+    slug: 'isotope',
+    title: 'Isotope',
+    subtitle: 'An Agent-Native Atomic Design System for SwiftUI',
+    category: 'Design Systems Architecture & SwiftUI Engineering',
+    role: 'Creator, Design Systems Architect & SwiftUI Engineer',
+    impactMetric: '86 Components | Swift 6 (iOS, macOS, visionOS) | Open Source',
+    description:
+      'Built an open-source, white-label Atomic Design System in Swift 6 with 86 components, algorithmic WCAG ColorRamps, 1:1 Figma parity, and machine-readable AI agent governance.',
+    coverImage: '/images/isotope/hero-cover.png',
+  },
+  {
     slug: 'ai-prototyping',
     title: 'AI-Led Prototyping Systems & Async Review',
     subtitle: 'Multi-Brand Capability, Automated Heuristics & Live Showcase Hubs',

@@ -431,6 +431,11 @@ em {
   margin-bottom: 2rem;
 }
 
+.image-grid-2 figure .image-caption {
+  margin-top: 0.75rem;
+  margin-bottom: 0;
+}
+
 .project-note {
   text-align: center;
   margin: 3.5rem auto 2rem;

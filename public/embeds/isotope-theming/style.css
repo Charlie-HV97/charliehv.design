@@ -1,0 +1,407 @@
+/* IsotopeUX — Section 4 Theming Engine ("Two Ways to Brandify") Styles */
+
+:root {
+  --iso-bg: #f6f4ef;
+  --iso-surface: #ffffff;
+  --iso-surface-alt: #efece4;
+  --iso-text: #16181d;
+  --iso-muted: #5a606d;
+  --iso-border: #d8d3c8;
+  --iso-brand: #0b253c;
+  --iso-on-brand: #ffffff;
+  --iso-accent: #3a6b54;
+  --iso-secondary-bg: #e9eef3;
+  --iso-secondary-text: #0b253c;
+  --iso-radius-card: 14px;
+  --iso-radius-btn: 10px;
+  --iso-radius-input: 8px;
+  --iso-font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", system-ui, sans-serif;
+  --iso-header-bg: rgba(246, 244, 239, 0.88);
+  --iso-footer-bg: rgba(255, 255, 255, 0.92);
+}
+
+[data-iso-brand="botanical"] {
+  --iso-brand: #2d6a4f;
+  --iso-accent: #40916c;
+  --iso-secondary-bg: #e6f2ec;
+  --iso-secondary-text: #1b4332;
+}
+
+[data-iso-brand="azure"] {
+  --iso-brand: #0077cc;
+  --iso-accent: #0ea5e9;
+  --iso-secondary-bg: #e6f4fe;
+  --iso-secondary-text: #07477a;
+}
+
+[data-iso-brand="coral"] {
+  --iso-brand: #d96b52;
+  --iso-accent: #e07a5f;
+  --iso-secondary-bg: #fbeee9;
+  --iso-secondary-text: #8c3723;
+}
+
+[data-iso-brand="connecticut"] {
+  --iso-brand: #1d4ed8;
+  --iso-accent: #0284c7;
+  --iso-secondary-bg: #eef2ff;
+  --iso-secondary-text: #1e3a8a;
+}
+
+/* Method 02: BrandTheme Protocol overrides geometry & typography */
+[data-iso-method="protocol"][data-iso-geometry="sharp"] {
+  --iso-radius-card: 2px;
+  --iso-radius-btn: 2px;
+  --iso-radius-input: 2px;
+  --iso-font: "Georgia", "New York", ui-serif, serif;
+}
+
+[data-iso-method="protocol"][data-iso-geometry="editorial"] {
+  --iso-radius-card: 6px;
+  --iso-radius-btn: 999px;
+  --iso-radius-input: 6px;
+  --iso-font: "Georgia", "New York", ui-serif, serif;
+}
+
+[data-iso-method="protocol"][data-iso-geometry="soft"] {
+  --iso-radius-card: 22px;
+  --iso-radius-btn: 999px;
+  --iso-radius-input: 16px;
+  --iso-font: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", sans-serif;
+}
+
+[data-iso-mode="dark"] {
+  --iso-bg: #111318;
+  --iso-surface: #1a1d24;
+  --iso-surface-alt: #242833;
+  --iso-text: #f3f4f6;
+  --iso-muted: #9ca3af;
+  --iso-border: #2e3340;
+  --iso-secondary-bg: #242b38;
+  --iso-secondary-text: #e5e7eb;
+  --iso-header-bg: rgba(17, 19, 24, 0.88);
+  --iso-footer-bg: rgba(26, 29, 36, 0.92);
+}
+
+#app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 844px;
+  background: var(--iso-bg);
+  color: var(--iso-text);
+  position: relative;
+  font-family: var(--iso-font);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#header-slot {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--iso-header-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--iso-border);
+  padding-top: 50px;
+  border-radius: 48px 48px 0 0;
+  overflow: hidden;
+}
+
+.shell-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 48px;
+  padding: 0 16px;
+}
+
+.shell-title {
+  font-size: 15.5px;
+  font-weight: 700;
+  margin: 0;
+  text-align: center;
+}
+
+.shell-header-spacer {
+  width: 32px;
+}
+
+.iso-mode-pill {
+  background: var(--iso-surface);
+  border: 1px solid var(--iso-border);
+  color: var(--iso-text);
+  border-radius: 999px;
+  padding: 4px 9px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+#content-slot {
+  flex: 1 1 auto;
+  padding: 14px 16px 88px 16px;
+}
+
+#footer-slot {
+  position: sticky;
+  bottom: 0;
+  z-index: 20;
+  background: var(--iso-footer-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-top: 1px solid var(--iso-border);
+  padding-bottom: 24px;
+}
+
+.shell-bottom-nav {
+  display: flex;
+  justify-content: space-around;
+  padding: 8px 0 4px;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.shell-nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: none;
+  border: none;
+  gap: 3px;
+  cursor: pointer;
+  color: var(--iso-muted);
+}
+
+.shell-nav-item.active {
+  color: var(--iso-brand);
+}
+
+.shell-nav-icon {
+  font-size: 16px;
+}
+
+.shell-nav-label {
+  font-size: 10px;
+  font-weight: 600;
+}
+
+/* Segmented Control */
+.ds-segmented {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  background: var(--iso-surface-alt);
+  padding: 3px;
+  border-radius: 10px;
+  border: 1px solid var(--iso-border);
+  margin-bottom: 12px;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.ds-seg-btn {
+  border: none;
+  background: transparent;
+  color: var(--iso-muted);
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 7px 6px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.ds-seg-btn.is-active {
+  background: var(--iso-surface);
+  color: var(--iso-text);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.iso-card {
+  background: var(--iso-surface);
+  border: 1px solid var(--iso-border);
+  border-radius: var(--iso-radius-card);
+  padding: 14px;
+  margin-bottom: 12px;
+  transition: border-radius 0.25s ease;
+}
+
+.iso-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.iso-card-title {
+  font-size: 14px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.iso-code-tag {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 10px;
+  background: var(--iso-surface-alt);
+  color: var(--iso-muted);
+  padding: 2px 6px;
+  border-radius: 6px;
+}
+
+.ds-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.ds-chip {
+  border: 1px solid var(--iso-border);
+  background: var(--iso-surface-alt);
+  color: var(--iso-text);
+  border-radius: 999px;
+  padding: 5px 10px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.ds-chip.is-selected {
+  background: var(--iso-brand);
+  color: var(--iso-on-brand);
+  border-color: var(--iso-brand);
+}
+
+.ds-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 0 14px;
+  border-radius: var(--iso-radius-btn);
+  font-size: 13px;
+  font-weight: 600;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: border-radius 0.25s ease, transform 0.1s ease;
+}
+
+.ds-btn:active {
+  transform: scale(0.97);
+}
+
+.ds-btn--brand {
+  background: var(--iso-brand);
+  color: var(--iso-on-brand);
+}
+
+.ds-btn--secondary {
+  background: var(--iso-secondary-bg);
+  color: var(--iso-secondary-text);
+  border-color: var(--iso-border);
+}
+
+.ds-btn--ghost {
+  background: transparent;
+  color: var(--iso-brand);
+}
+
+.ds-input {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 40px;
+  padding: 0 10px;
+  border-radius: var(--iso-radius-input);
+  border: 1px solid var(--iso-border);
+  background: var(--iso-surface-alt);
+  color: var(--iso-text);
+  font-size: 12.5px;
+  margin-bottom: 10px;
+  transition: border-radius 0.25s ease;
+}
+
+.iso-radii-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  margin-top: 10px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.iso-radius-pill {
+  background: var(--iso-surface-alt);
+  border: 1px solid var(--iso-border);
+  border-radius: 6px;
+  padding: 5px 6px;
+  text-align: center;
+  font-size: 10px;
+  color: var(--iso-muted);
+}
+
+.iso-radius-pill strong {
+  display: block;
+  color: var(--iso-text);
+  font-size: 11px;
+  margin-top: 1px;
+}
+
+.iso-ramp-strip {
+  display: grid;
+  grid-template-columns: repeat(11, 1fr);
+  gap: 2px;
+  border-radius: 6px;
+  overflow: hidden;
+  margin: 8px 0 4px;
+}
+
+.iso-ramp-swatch {
+  height: 22px;
+}
+
+.iso-code-block {
+  background: #0f172a;
+  color: #e2e8f0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 10.5px;
+  line-height: 1.45;
+  padding: 10px 12px;
+  border-radius: var(--iso-radius-card);
+  overflow-x: auto;
+  margin: 0;
+  white-space: pre;
+}
+
+.ds-toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--iso-border);
+}
+
+.ds-toggle {
+  width: 44px;
+  height: 26px;
+  border-radius: 999px;
+  background: var(--iso-border);
+  border: none;
+  padding: 3px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.ds-toggle.is-on {
+  background: var(--iso-brand);
+}
+
+.ds-toggle-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #ffffff;
+  transition: transform 0.15s ease;
+}
+
+.ds-toggle.is-on .ds-toggle-thumb {
+  transform: translateX(18px);
+}

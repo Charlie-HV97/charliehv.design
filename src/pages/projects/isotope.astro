@@ -1,0 +1,250 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Isotope: An Agent-Native Atomic Design System for SwiftUI | Charlie Herbozo-Vidal"
+  description="How a Principal Product Designer engineered Isotope (IsotopeUX), an open-source, white-label SwiftUI design system with 86 components, algorithmic ColorRamps, and AI-native token governance."
+  image="/images/isotope/hero-cover.png"
+  passwordProtected={false}
+>
+  <div class="case-study">
+    <a href="/" class="back-link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7" /></svg>
+      Back to Systems &amp; Work
+    </a>
+
+    <h1>Isotope</h1>
+    <p class="project-subtitle" style="text-align: center; color: var(--color-muted); margin-bottom: 2rem;">
+      An Agent-Native, White-Label Atomic Design System for SwiftUI
+    </p>
+
+    <!-- Executive Scorecard -->
+    <div class="project-meta-list">
+      <p><span class="meta-label">Role:</span> Creator, Design Systems Architect &amp; SwiftUI Engineer</p>
+      <p><span class="meta-label">Platform &amp; Stack:</span> Swift 6 • SwiftUI (iOS 18+, macOS 15+, visionOS 1+) • Swift Package Manager (<code>.xcframework</code>) • Figma Variables &amp; Code Connect</p>
+      <p><span class="meta-label">System Footprint:</span> <strong>86 Composable Components</strong> (28 Atoms, 34 Molecules, 17 Organisms, 6 Templates, 1 Page)</p>
+      <p><span class="meta-label">Strategic Focus:</span> Design-Engineering Parity • White-Label Theming • Designer Onboarding to SwiftUI • AI Agent Governance</p>
+      <p><span class="meta-label">Resources:</span> <a href="https://github.com/Charlie-HV97/IsotopeUX" target="_blank" rel="noopener noreferrer">GitHub (IsotopeUX)</a> • <a href="https://swiftpackageindex.com/Charlie-HV97/IsotopeUX" target="_blank" rel="noopener noreferrer">Swift Package Index</a> • <a href="https://www.figma.com/community/file/1711948285616844588" target="_blank" rel="noopener noreferrer">Figma UI Kit (Default)</a> • <a href="https://www.figma.com/community/file/1711949637698102064" target="_blank" rel="noopener noreferrer">Figma Showcase (Connecticut)</a></p>
+    </div>
+
+    <p class="project-intro">
+      As a design leader, my philosophy rests on two pillars: open communication and shared understanding with peer disciplines like Engineering and Product, and the belief that great design does not require suffocating rigidity. Consistency, not constraint, is what creates cohesive experiences.
+    </p>
+    <p>
+      Seeing how designers on my teams struggled to communicate intent to engineers while finding existing systems overly rigid, I set out to build a bridge: a flexible yet consistent system that accelerates both disciplines and integrates natively with AI workflows. That is how <strong>Isotope</strong> (published as <code>IsotopeUX</code>) was born. Rooted in Atomic Design with the expressiveness of declarative SwiftUI, it helps designers translate systems thinking into real code while deepening my own mastery of SwiftUI, accessibility, and systems architecture. I released it as an open, white-label package so other designers and engineers can learn, build, and grow with it.
+    </p>
+
+    <!-- ASSET SLOT 1: Hero Cover -->
+    <img src="/images/isotope/hero-cover.png" alt="Isotope Design System component showcase across iOS, macOS, and visionOS" class="project-image" loading="lazy" />
+    <p class="image-caption">Isotope (IsotopeUX): A white-label, multi-platform SwiftUI system engineered for clarity, theming, and cross-functional fluency.</p>
+
+    <h2>1. Strategic Intent: Closing the Design-Engineering Divide</h2>
+    <p>
+      Most friction between design and engineering isn't caused by lack of talent. It is caused by operating in different mental models. Designers think in tokens, hierarchy, and reusable states; native engineers think in state management, type safety, and view composition.
+    </p>
+    <p>
+      I built Isotope to <strong>eliminate the translation tax</strong> between disciplines:
+    </p>
+    <ul>
+      <li><strong>Shared Architectural Fluency:</strong> Writing the Swift 6 package myself gave me first-hand command of layout constraints, environment injection, and API ergonomics, enabling sharper technical partnerships with engineering leads.</li>
+      <li><strong>A Learning Bridge for Designers:</strong> Stock SwiftUI encourages ad-hoc inline modifiers that feel foreign to Figma users. Isotope structures SwiftUI around familiar design concepts so designers can read, compose, and prototype in real code without hitting a wall.</li>
+      <li><strong>A Productized, Themable Foundation:</strong> Rather than a static portfolio exercise, Isotope is packaged as an MIT-licensed Swift Package that teams can drop into an app and theme in minutes.</li>
+    </ul>
+
+    <h2>2. Outcome &amp; Results: A Shipped Multi-Platform Ecosystem</h2>
+    <p>
+      Isotope shipped as an end-to-end productized ecosystem rather than a theoretical spec:
+    </p>
+    <ul>
+      <li><strong>86 Composable SwiftUI Components:</strong> 28 Atoms, 34 Molecules, 17 Organisms, 6 Templates, and 1 Page compiled into a fast multi-slice <code>.xcframework</code> on <a href="https://github.com/Charlie-HV97/IsotopeUX" target="_blank" rel="noopener noreferrer">GitHub</a> and <a href="https://swiftpackageindex.com/Charlie-HV97/IsotopeUX" target="_blank" rel="noopener noreferrer">Swift Package Index</a>.</li>
+      <li><strong>Published Figma Community Parity:</strong> A full <a href="https://www.figma.com/community/file/1711948285616844588" target="_blank" rel="noopener noreferrer">Default UI Kit</a> (180 Variables, 80 components across 46 variant sets) and <a href="https://www.figma.com/community/file/1711949637698102064" target="_blank" rel="noopener noreferrer">Connecticut Theme Showcase</a> wired to Swift via <strong>Figma Code Connect</strong> and <code>FigmaVariablesExport.json</code>.</li>
+      <li><strong>AI-Ready Governance:</strong> Machine-readable <code>isotopeux_manifest.json</code> and <code>.cursorrules</code> so coding agents generate token-compliant screens without falling back to raw SwiftUI primitives.</li>
+      <li><strong>Interactive ProtoStage Validation:</strong> Real multi-screen flows and live brand switching running in <strong>ProtoStage</strong>, embedded below.</li>
+    </ul>
+
+    <div class="protostage-embeds-grid">
+      <figure class="protostage-embed-card">
+        <div class="protostage-embed-header">
+          <strong>01 · Component Flow</strong>
+          <a href="/embeds/isotope-flow/embed.html" target="_blank" rel="noopener noreferrer">Open Fullscreen ↗</a>
+        </div>
+        <iframe
+          src="/embeds/isotope-flow/embed.html?theme=light"
+          title="Isotope Flow Interactive Prototype"
+          loading="lazy"
+          class="protostage-embed-iframe"
+        ></iframe>
+        <figcaption class="image-caption"><code>isotope-flow</code>: Multi-screen Atomic composition in action.</figcaption>
+      </figure>
+
+      <figure class="protostage-embed-card">
+        <div class="protostage-embed-header">
+          <strong>02 · Multi-Brand Theming</strong>
+          <a href="/embeds/isotope-theming/embed.html" target="_blank" rel="noopener noreferrer">Open Fullscreen ↗</a>
+        </div>
+        <iframe
+          src="/embeds/isotope-theming/embed.html?theme=light"
+          title="Isotope Theming Interactive Prototype"
+          loading="lazy"
+          class="protostage-embed-iframe"
+        ></iframe>
+        <figcaption class="image-caption"><code>isotope-theming</code>: Live brand &amp; surface switching.</figcaption>
+      </figure>
+    </div>
+
+    <style>
+      .protostage-embeds-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 1.5rem;
+        margin: 2rem 0 2.5rem;
+      }
+      .protostage-embed-card {
+        margin: 0;
+        border: 1px solid var(--color-border, #e2e8f0);
+        border-radius: 12px;
+        overflow: hidden;
+        background: #f8fafc;
+      }
+      .protostage-embed-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0.65rem 0.9rem;
+        border-bottom: 1px solid var(--color-border, #e2e8f0);
+        font-size: 0.85rem;
+      }
+      .protostage-embed-header a {
+        font-size: 0.78rem;
+      }
+      .protostage-embed-iframe {
+        width: 100%;
+        height: 660px;
+        border: 0;
+        display: block;
+      }
+      .protostage-embed-card .image-caption {
+        padding: 0.5rem 0.9rem 0.75rem;
+        margin: 0;
+      }
+    </style>
+
+    <h2>3. System Architecture: 86 Components Structured by Atomic Design</h2>
+    <p>
+      Many component libraries collapse under their own weight because they treat every screen variation as a boolean flag. In Isotope, I favored <strong>composition over configuration</strong>, enforcing Brad Frost's Atomic Design directly across 86 SwiftUI components:
+    </p>
+    <ul>
+      <li><strong>Tokens (<code>Primitives</code>, <code>Semantics</code>, <code>Typography</code>, <code>Elevation</code>):</strong> The single source of truth for scale, color, type, motion, and depth.</li>
+      <li><strong>28 Atoms:</strong> Focused, accessible primitives including <code>DSButton</code>, <code>DSIconButton</code>, <code>DSTextField</code>, <code>DSTextArea</code>, <code>DSToggle</code>, <code>DSCheckBox</code>, <code>DSRadioSelector</code>, <code>DSSlider</code>, <code>DSStepper</code>, <code>DSStatusBadge</code>, <code>DSChips</code>, <code>DSAvatar</code>, and <code>DSProgressBar</code>.</li>
+      <li><strong>34 Molecules:</strong> Reusable combinations and layout containers including <code>DSCard</code>, <code>DSBentoGrid</code>, <code>DSFormField</code>, <code>DSSearchBar</code>, <code>DSSegmentedControl</code>, <code>DSTabBar</code>, <code>DSDateSelector</code>, <code>DSCodeInput</code>, <code>DSFileUpload</code>, and <code>DSSwipeAction</code>.</li>
+      <li><strong>17 Organisms, 6 Templates &amp; 1 Page:</strong> Domain-ready compositions (<code>DSPageHeader</code>, <code>DSHeroBanner</code>, <code>DSMetricCard</code>, <code>DSModal</code>, <code>DSNavigationRail</code>, <code>DSTable</code>, <code>DSToast</code>, <code>DSBottomSheet</code>, <code>DSSkeleton</code>, <code>DSPage</code>) that scale across iOS, macOS, and visionOS.</li>
+    </ul>
+
+    <!-- ASSET SLOT 3: Atomic Architecture Diagram -->
+    <img src="/images/isotope/atomic-architecture.png" alt="Isotope Atomic Design architecture diagram mapping Tokens, Atoms, Molecules, Organisms, Templates, and Pages" class="project-image" loading="lazy" />
+    <p class="image-caption">Atomic Hierarchy in Code: Mirroring how designers structure Figma libraries so navigation and composition feel intuitive.</p>
+
+    <h2>4. Theming Engine: Two Ways to Brandify</h2>
+    <p>
+      A design system only proves its rigor when it supports multiple brands without rewriting components. Isotope exposes <strong>two distinct ways to define a brand theme</strong>, injecting across an entire app in one line via <code>.brandTheme(myBrand)</code>:
+    </p>
+    <ul>
+      <li><strong>1. Algorithmic Turnkey Ramps (<code>ColorRamp(hex:)</code> + <code>DSBrand</code>):</strong> Pass base hex strings into <code>DSBrand</code> and Isotope automatically generates an 11-shade tonal scale (<code>shade050</code> through <code>shade950</code>) with light/dark surface and contrast resolution.</li>
+      <li><strong>2. Explicit Scales &amp; <code>BrandTheme</code> Protocol:</strong> For teams with locked brand guidelines, conform directly to <code>BrandTheme</code> (or pass all 11 explicit shades) to customize typography, radii, strokes, frosted materials, and motion curves.</li>
+    </ul>
+
+    <!-- ASSET SLOT 4: Theming Showcase + 2 Code Approaches -->
+    <img src="/images/isotope/theming-dsbutton.png" alt="One SwiftUI API across multiple brand themes using DSButton and .brandTheme()" class="project-image" loading="lazy" />
+    <p class="image-caption">Multi-Brand Output: One SwiftUI API powering Default, Botanical, Azure, and Coral Studio themes.</p>
+
+    <div class="image-grid-2">
+      <figure>
+        <img src="/images/isotope/brandify-turnkey.png" alt="Turnkey DSBrand and ColorRamp(hex:) code example generating an 11-step shade ramp" loading="lazy" />
+        <figcaption class="image-caption">Method 01 (Turnkey): Pass base hexes into <code>DSBrand</code> and <code>ColorRamp(hex:)</code>.</figcaption>
+      </figure>
+      <figure>
+        <img src="/images/isotope/brandify-protocol.png" alt="Full control BrandTheme protocol conformance code example customizing typography, radii, materials, and motion" loading="lazy" />
+        <figcaption class="image-caption">Method 02 (Full Control): Conform to <code>BrandTheme</code> for bespoke geometry, materials, and motion.</figcaption>
+      </figure>
+    </div>
+
+    <h2>5. API Ergonomics: Convenience Initializers &amp; Fluent Modifiers</h2>
+    <p>
+      Designers learning SwiftUI often bounce off verbose modifier chains and inconsistent parameter orders. Every component in Isotope is built around <strong>predictable convenience initializers</strong> and <strong>fluent environment modifiers</strong> like <code>.brandTheme(...)</code> and <code>.contentDensity(...)</code>. Once you learn how one Atom is configured, the entire 86-component library follows the same mental model.
+    </p>
+
+    <!-- ASSET SLOT 5: API Ergonomics Code Comparison -->
+    <img src="/images/isotope/api-ergonomics-diff.png" alt="Side-by-side comparison of 20+ lines of Stock SwiftUI boilerplate versus 6 lines of IsotopeUX" class="project-image" loading="lazy" />
+    <p class="image-caption">API Ergonomics: Replacing repetitive inline SwiftUI boilerplate with concise, designer-native composition.</p>
+
+    <h2>6. AI Integration &amp; Design-to-Code Parity</h2>
+    <p>
+      Without machine-readable guardrails, AI coding assistants default to raw SwiftUI primitives and hardcoded hex values. Isotope closes the loop between design and AI execution by shipping <code>Tokens.json</code>, <code>FigmaVariablesExport.json</code>, <strong>Figma Code Connect</strong> templates, <code>.cursorrules</code>, and <code>isotopeux_manifest.json</code>. On the design side, the published <a href="https://www.figma.com/community/file/1711948285616844588" target="_blank" rel="noopener noreferrer">IsotopeUX Figma UI Kit</a> (180 Variables, 80 components across 46 variant sets) and <a href="https://www.figma.com/community/file/1711949637698102064" target="_blank" rel="noopener noreferrer">Connecticut Theme Showcase</a> keep Figma Specs, engineers, and AI agents (Cursor, Claude Code, Copilot, Antigravity) speaking the exact same component and token vocabulary.
+    </p>
+
+    <!-- ASSET SLOT 6: AI Manifest + Agent Scaffolding Grid -->
+    <div class="image-grid-2">
+      <figure>
+        <img src="/images/isotope/ai-manifest-code.png" alt="Machine-readable isotopeux_manifest.json snippet connected to Tokens.json, FigmaVariablesExport.json, and Code Connect" loading="lazy" />
+        <figcaption class="image-caption">Machine-Readable Contract: <code>isotopeux_manifest.json</code>, JSON tokens, and Code Connect.</figcaption>
+      </figure>
+      <figure>
+        <img src="/images/isotope/agent-scaffolding.png" alt="AI coding agent scaffolding a compliant SwiftUI screen using isotopeux_manifest.json" loading="lazy" />
+        <figcaption class="image-caption">Agent-Native Governance: Keeping AI-generated SwiftUI strictly on-system.</figcaption>
+      </figure>
+    </div>
+
+    <h2>7. System-Level Innovations</h2>
+    <p>
+      Rather than treating accessibility and contrast as sprint-end checklists, Isotope bakes inclusive behavior and color math directly into the system layer:
+    </p>
+    <ul>
+      <li><strong>Algorithmic <code>ColorRamp</code> &amp; Contrast Resolution:</strong> Single-hex initializers compute 11-step perceptual ramps, while <code>resolveSemantics(for:)</code> and <code>onBrand(for:)</code> automatically resolve light mode, dark mode, disabled states, and WCAG-safe foreground pairings.</li>
+      <li><strong>Accessibility-First by Default:</strong> Every <code>.dsFont()</code> token scales with Dynamic Type, brand motion tokens auto-disable under Reduce Motion, interactive controls enforce 44pt HIG touch floors, and icon-only controls require an explicit <code>accessibilityLabel</code> at compile time.</li>
+      <li><strong>Resolved VoiceOver Labels &amp; Traits:</strong> Complex controls like <code>DSToggle</code> unify child elements and expose resolved state labels (<code>Loading</code>, <code>On</code>, <code>Off</code>) cleanly to assistive technologies out of the box.</li>
+    </ul>
+
+    <!-- ASSET SLOT 7: Accessibility by Default + Interactive A11y Prototype -->
+    <div class="image-grid-2" style="align-items: start;">
+      <figure>
+        <img src="/images/isotope/accessibility-by-default.png" alt="Four ways Isotope builds accessibility into the system: semantic contrast, Reduce Motion, Dynamic Type, and VoiceOver" loading="lazy" />
+        <figcaption class="image-caption">System-Level Innovations: Contrast, Reduce Motion, Dynamic Type, and VoiceOver resolved automatically.</figcaption>
+      </figure>
+      <figure class="protostage-embed-card">
+        <div class="protostage-embed-header">
+          <strong>Interactive Demo · Accessibility by Default</strong>
+          <a href="/embeds/isotope-a11y/embed.html" target="_blank" rel="noopener noreferrer">Open Fullscreen ↗</a>
+        </div>
+        <iframe
+          src="/embeds/isotope-a11y/embed.html?theme=light"
+          title="Isotope Accessibility Interactive Prototype"
+          loading="lazy"
+          class="protostage-embed-iframe"
+        ></iframe>
+        <figcaption class="image-caption"><code>isotope-a11y</code>: Test Dynamic Type, Reduce Motion &amp; contrast live.</figcaption>
+      </figure>
+    </div>
+
+    <h2>8. Key Learnings &amp; Trade-Offs</h2>
+    <p>
+      Building Isotope end-to-end reshaped how I approach design systems leadership and cross-functional collaboration:
+    </p>
+    <ul>
+      <li><strong>Flexibility vs. Environment Propagation:</strong> Balancing open customization with SwiftUI's <code>Environment</code> injection taught me where to expose protocol hooks (<code>BrandTheme</code>) versus where to lock down structural defaults.</li>
+      <li><strong>Atomic Trade-Offs &amp; Binary Distribution:</strong> Enforcing strict Atomic composition prevented flag-bloated views, while distributing <code>IsotopeUX</code> as a pre-compiled <code>.xcframework</code> kept client Xcode builds fast alongside a readable <code>isotopeux_manifest.json</code>.</li>
+      <li><strong>Balancing Design, Code &amp; Hand-Offs:</strong> Navigating SwiftUI's layout and accessibility APIs first-hand eliminated guesswork in engineering hand-offs and showed through ProtoStage how framing native APIs around Figma concepts lowers the barrier for designers stepping into code.</li>
+    </ul>
+
+    <p style="margin-top: 2rem;">
+      If you are a <strong>designer</strong> looking to learn more about design systems and SwiftUI, give Isotope a try and share what clicks or feels confusing. If you are an <strong>engineer</strong> building an app, test the API ergonomics and tell me where the rough edges are. And if you are a <strong>design leader</strong> looking to transform how your team builds and scales design systems, reach out to discuss how we can accelerate your design operations.
+    </p>
+
+    <div class="project-meta-list" style="margin-top: 2rem;">
+      <p><span class="meta-label">GitHub Repository:</span> <a href="https://github.com/Charlie-HV97/IsotopeUX" target="_blank" rel="noopener noreferrer">https://github.com/Charlie-HV97/IsotopeUX</a></p>
+      <p><span class="meta-label">Swift Package Index:</span> <a href="https://swiftpackageindex.com/Charlie-HV97/IsotopeUX" target="_blank" rel="noopener noreferrer">https://swiftpackageindex.com/Charlie-HV97/IsotopeUX</a></p>
+      <p><span class="meta-label">Figma Community:</span> <a href="https://www.figma.com/community/file/1711948285616844588" target="_blank" rel="noopener noreferrer">UI Kit (Default Theme)</a> • <a href="https://www.figma.com/community/file/1711949637698102064" target="_blank" rel="noopener noreferrer">Connecticut Theme Showcase</a></p>
+      <p><span class="meta-label">Install via SPM:</span> <code>https://github.com/Charlie-HV97/IsotopeUX.git</code></p>
+    </div>
+  </div>
+</BaseLayout>
