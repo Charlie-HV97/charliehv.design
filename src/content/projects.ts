@@ -15,6 +15,17 @@ export interface Project {
 
 export const featuredProjects: Project[] = [
   {
+    slug: 'protostage',
+    title: 'ProtoStage',
+    subtitle: 'Open Prototyping & Community Showcase for Designers',
+    category: 'Design Tooling, Community & AI Workflows',
+    role: 'Creator, Product Strategist & Design Technologist',
+    impactMetric: 'Free Hosting & Embeds | r/ProtoStage Community | Open Source',
+    description:
+      'Built an open, AI-friendly prototyping studio so designers can freely publish live prototypes, embed them on their own portfolios without paid memberships, gather instant critique on Reddit, and hand off cleanly to engineering.',
+    coverImage: '/images/protostage/hero-cover.jpg',
+  },
+  {
     slug: 'isotope',
     title: 'Isotope',
     subtitle: 'An Agent-Native Atomic Design System for SwiftUI',

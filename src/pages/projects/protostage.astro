@@ -1,0 +1,173 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="ProtoStage — Open Prototyping & Community Showcase for Designers | Charlie Herbozo-Vidal"
+  description="ProtoStage is a free, open prototyping suite and community showcase built for designers—enabling AI-native flow creation, live portfolio embeds, instant Reddit critique, and async engineering handoff."
+  image="/images/protostage/hero-cover.jpg"
+  passwordProtected={false}
+>
+  <div class="case-study">
+    <a href="/" class="back-link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7" /></svg>
+      Back to Systems &amp; Work
+    </a>
+
+    <h1>ProtoStage</h1>
+    <p class="project-subtitle" style="text-align: center; color: var(--color-muted); margin-bottom: 2rem;">
+      Open Prototyping &amp; Community Showcase for Designers • Free Portfolio Embeds • Instant Reddit Critique • AI-Ready
+    </p>
+
+    <!-- Executive Scorecard -->
+    <div class="project-meta-list">
+      <p><span class="meta-label">Role:</span> Creator, Product Strategist &amp; Design Technologist</p>
+      <p><span class="meta-label">Built For:</span> Product Designers, Portfolio Builders &amp; the Design Community</p>
+      <p><span class="meta-label">Core Experience:</span> Native macOS Studio &amp; Terminal Launcher • Free Public Showcase • Portfolio Embeds • <code>r/ProtoStage</code> Interactive Posts</p>
+      <p><span class="meta-label">Resources:</span> <a href="https://protostage.github.io/protostage-gallery/" target="_blank" rel="noopener noreferrer">Live Showcase Gallery</a> • <a href="https://www.reddit.com/r/ProtoStage/" target="_blank" rel="noopener noreferrer">r/ProtoStage Community</a> • <a href="https://github.com/ProtoStage" target="_blank" rel="noopener noreferrer">GitHub Organization</a></p>
+    </div>
+
+    <p class="project-intro">
+      While building my own portfolio, I ran into a frustrating reality: as dynamic as the modern web is, interaction and experience designers still have no great way to showcase their work in an interactive, experiential way. We're forced to rely on static screenshots, passive video recordings, or external links. I thought designers deserved better. So I built <strong>ProtoStage</strong>—a free, open suite of tools (a native macOS studio, terminal/AI-native tools, a public hosting showcase, and a Reddit app) designed to help designers bring prototypes to life, share them freely, and gather real feedback.
+    </p>
+
+    <!-- ASSET SLOT 1: Hero Cover / Studio Desktop App -->
+    <img src="/images/protostage/hero-cover.jpg" alt="ProtoStage Studio showing a live mobile prototype alongside a clean visual flow canvas" class="project-image" loading="lazy" />
+    <p class="image-caption">ProtoStage Studio: Built so designers spend less time wiring interactions and more time thinking through the experience.</p>
+
+    <h2>1. Strategic Intent: Removing Friction from Thinking to Sharing</h2>
+    <p>
+      Beyond the portfolio gap, I wanted to accelerate how designers bring prototypes to life while maximizing the time they spend <strong>thinking</strong> through the interactions they want to achieve. That meant tackling three recurring frictions:
+    </p>
+    <ul>
+      <li><strong>Collaboration with Engineering Stymied by Static Images:</strong> Handing off flat mockups leaves edge cases, transitions, and state changes open to interpretation.</li>
+      <li><strong>Time Lost Wiring Every Prototype:</strong> Designers spend hours manually linking screens and states instead of evaluating user flows and craft.</li>
+      <li><strong>Slow Review Cadence Up the Chain:</strong> Without an easy way to publish and share living work, getting stakeholder alignment turns into a calendar bottleneck.</li>
+    </ul>
+    <p>
+      ProtoStage solves these pain points as a connected system—letting designers plug into their own design systems (Figma libraries or codebases), use AI natively to accelerate tedious wiring without losing creative control, publish to a shareable hub for faster reviews, and embed live prototypes directly into their own sites.
+    </p>
+
+    <h2>2. The Outcome: Live, Interactive Prototypes Inside a Case Study</h2>
+    <p>
+      Instead of asking visitors to imagine how a flow feels from static mocks, ProtoStage lets you drop living, tappable prototypes straight into any webpage or portfolio. Below are sample interactive flows powered by ProtoStage embeds:
+    </p>
+
+    <!-- LIVE EMBEDS: Interactive ProtoStage prototypes -->
+    <div class="image-grid-2" style="margin: 2rem 0;">
+      <figure>
+        <iframe
+          src="/embeds/demo-fintech-send/embed.html?theme=transparent"
+          title="Fintech Send Money Interactive Prototype"
+          loading="lazy"
+          allowtransparency="true"
+          style="width: 100%; height: 640px; border: none; background: transparent; border-radius: 12px;"
+        ></iframe>
+        <figcaption class="image-caption">Sample Flow 1 (Fintech Send): Interactive mobile prototype with switchable happy-path and edge-case scenarios.</figcaption>
+      </figure>
+      <figure>
+        <iframe
+          src="/embeds/demo-health-intake/embed.html?theme=transparent"
+          title="Healthcare Intake Step Wizard Interactive Prototype"
+          loading="lazy"
+          allowtransparency="true"
+          style="width: 100%; height: 640px; border: none; background: transparent; border-radius: 12px;"
+        ></iframe>
+        <figcaption class="image-caption">Sample Flow 2 (Healthcare Intake): Multi-step wizard running live inside the case study—zero video or static screenshots.</figcaption>
+      </figure>
+    </div>
+
+    <h2>3. One-Click Publishing &amp; Free Portfolio Embeds</h2>
+    <p>
+      Designers shouldn't need a paid membership to Behance or a hosted prototyping platform just to share interactive work. At the core of ProtoStage is a simple workflow: <strong>build locally, publish freely.</strong>
+    </p>
+    <ul>
+      <li><strong>A Live Public Showcase Page:</strong> Clicking <strong>Publish</strong> pushes your prototype to the open <strong>ProtoStage Showcase Gallery</strong> on GitHub Pages—giving you a clean, permanent URL to send to hiring managers, clients, or teammates.</li>
+      <li><strong>Drop-In Portfolio Embeds:</strong> Copy a lightweight embed snippet and drop the living prototype directly into your personal website, Notion, or case study.</li>
+    </ul>
+
+    <!-- ASSET SLOT 2: Showcase Gallery & Embeds -->
+    <img src="/images/protostage/showcase-gallery.jpg" alt="ProtoStage public Showcase Gallery displaying live interactive prototypes and embed options" class="project-image" loading="lazy" />
+    <p class="image-caption">Free Public Showcase &amp; Embeds: Publish once to get a shareable live link and an interactive embed for your own site.</p>
+
+    <h2>4. Immediate Community Feedback on Reddit</h2>
+    <p>
+      Great design grows in community. I wanted designers—whether students, job seekers, or senior practitioners—to have a welcoming place to share real, interactive work and ask for honest feedback on both their craft and their careers.
+    </p>
+    <p>
+      ProtoStage includes a native Reddit app for <strong><code>r/ProtoStage</code></strong>. With one action from the Studio or CLI, designers can publish their prototype as a live, interactive Reddit post where peers can tap through the experience right inside the feed and leave thoughtful critique in the comments.
+    </p>
+
+    <!-- ASSET SLOT 3: Studio Flow & Reddit Community Grid -->
+    <div class="image-grid-2">
+      <figure>
+        <img src="/images/protostage/wireframe-canvas.png" alt="ProtoStage Studio wireframe mode and scenario flow view" loading="lazy" />
+        <figcaption class="image-caption">Focus on the Flow: Toggle wireframe mode or switch between happy paths and edge cases in one click.</figcaption>
+      </figure>
+      <figure>
+        <img src="/images/protostage/reddit-post.jpg" alt="Interactive ProtoStage prototype running directly inside an r/ProtoStage Reddit post" loading="lazy" />
+        <figcaption class="image-caption">r/ProtoStage on Reddit: Peers tap through your live prototype directly in the feed to give real UX &amp; career feedback.</figcaption>
+      </figure>
+    </div>
+
+    <h2>5. Async Reviews &amp; Effortless Engineering Handoff</h2>
+    <p>
+      Reviews shouldn't require a 30-minute calendar invite. ProtoStage is built so stakeholders, clients, and engineers can review work on their own time:
+    </p>
+    <ul>
+      <li><strong>In-Context Async Comments:</strong> Reviewers click directly on any screen to leave pinned feedback right where an issue happens, eliminating vague email threads.</li>
+      <li><strong>Instant Scenario &amp; Wireframe Toggles:</strong> Reviewers can switch between the happy path, error states, and low-fidelity wireframe view to evaluate structure without visual distraction.</li>
+      <li><strong>One-Click Handoff Specs:</strong> When a flow is ready to build, ProtoStage automatically generates a clear handoff package—mapping every screen, transition, and starter React or SwiftUI code so engineers have everything they need.</li>
+    </ul>
+
+    <!-- ASSET SLOT 4: Async Review (Scenario Switcher + Pinned Comments) & Handoff Spec -->
+    <div class="image-grid-2">
+      <figure>
+        <img src="/images/protostage/scenario-switcher.jpg" alt="ProtoStage scenario switcher toggling Insufficient Funds Error and 2FA Security Hold" loading="lazy" />
+        <figcaption class="image-caption">Scenario Switcher: Reviewers toggle happy paths and edge-case error states on the fly.</figcaption>
+      </figure>
+      <figure>
+        <img src="/images/protostage/async-review.jpg" alt="In-frame pin comments with numbered markers and reviewer note" loading="lazy" />
+        <figcaption class="image-caption">Pinned Comments: Stakeholders and engineers drop numbered feedback directly on the screen.</figcaption>
+      </figure>
+    </div>
+
+    <img src="/images/protostage/handoff-spec.jpg" alt="Auto-generated engineering handoff spec with journey map and starter code" class="project-image" loading="lazy" />
+    <p class="image-caption">Effortless Handoff: Automatically turn approved flows into clear screen maps and starter code for engineers.</p>
+
+    <h2>6. Built for the Age of AI — Without Model Lock-In</h2>
+    <p>
+      AI is quickly becoming every designer's fastest collaborator, so ProtoStage was designed from day one to work hand-in-hand with AI agents. Instead of locking you into a single proprietary AI chat, ProtoStage connects to whichever agent you already prefer—Antigravity, Claude, ChatGPT, or local models—and gives it the right guardrails (your Figma tokens, domain context, and flow structure) so you can iterate in plain English without breaking your design.
+    </p>
+
+    <h2>7. Challenges, Trade-Offs &amp; How We Solved Them</h2>
+    <p>
+      Building a tool for designers meant constantly auditing our own assumptions—especially when technical capabilities threatened to get in the way of creative flow:
+    </p>
+    <ul>
+      <li><strong>Eliminating "Default Bias" in New Prototypes:</strong> Early versions pre-loaded every new project with an e-commerce checkout template and retail rules. Whether a designer was exploring a healthcare intake flow or an audio player, the AI kept steering them toward shopping carts. <em>The fix:</em> Replaced the biased starter with neutral archetypes (<em>Blank Slate</em>, <em>Tabbed Hub</em>, <em>Step Wizard</em>) and a brief 3-question design interview so every prototype starts from the designer's actual intent.</li>
+      <li><strong>Taming Tooling Sprawl in the Studio UI:</strong> As capabilities grew—Figma sync, Reddit publishing, visual checks, handoff specs—the desktop workspace began to feel like a cluttered developer cockpit, exposing internal QA controls and dropping designers straight into an active file. <em>The fix:</em> Introduced a welcoming Project Hub for starting and organizing work, removed internal-only buttons from the canvas, and consolidated all exporting into one unified <strong>Share</strong> menu.</li>
+      <li><strong>Keeping Reviews Focused on Flows, Not Broken Chrome or Early Polish:</strong> When iterating rapidly with AI, agents could accidentally overwrite navigation bars, while early stakeholders often fixated on colors and typography instead of information architecture. <em>The fix:</em> Separated the navigation frame from screen content, added automated pre-publish health checks, and built a 1-click <strong>Wireframe Mode</strong> so reviewers evaluate structure first.</li>
+      <li><strong>Solving the "Dead Link" Problem on Reddit:</strong> Dropping a portfolio URL into a Reddit thread rarely gets meaningful engagement—people don't want to leave their feed, and posts without context attract vague feedback. <em>The fix:</em> Built a native interactive post experience for <code>r/ProtoStage</code> with post flairs and an auto-pinned author prompt, letting peers tap through the live prototype directly inside the feed and leave focused UX or career critique.</li>
+    </ul>
+
+    <h2>8. What's Next: Expanding Community &amp; Live Collaboration</h2>
+    <p>
+      ProtoStage is actively evolving around three upcoming priorities driven by how designers actually collaborate:
+    </p>
+    <ul>
+      <li><strong>Live Multi-Player Walkthroughs:</strong> Real-time synchronized sessions with shared cursors and a <em>Pass Control</em> toggle—so remote design critiques feel like sitting side-by-side rather than watching a laggy screen share.</li>
+      <li><strong>Bespoke ProtoStage Design System:</strong> A dedicated, high-craft starter component kit so first-time prototypes feel cohesive out of the box while remaining effortless to customize.</li>
+      <li><strong>Richer Feedback Notifications:</strong> Expanding comment alerts beyond GitHub to Discord and email so designers never miss a critique from a peer, mentor, or stakeholder.</li>
+    </ul>
+
+    <div class="project-meta-list" style="margin-top: 2rem;">
+      <p>
+        If you're a designer looking to share your work, give <a href="https://protostage.github.io/protostage-gallery/" target="_blank" rel="noopener noreferrer">ProtoStage</a> a try. If you're a design leader looking to accelerate your design operations, <a href="/contact">let's chat</a>!
+      </p>
+      <p><span class="meta-label">Explore the Showcase:</span> <a href="https://protostage.github.io/protostage-gallery/" target="_blank" rel="noopener noreferrer">protostage.github.io/protostage-gallery</a></p>
+      <p><span class="meta-label">Join the Community:</span> <a href="https://www.reddit.com/r/ProtoStage/" target="_blank" rel="noopener noreferrer">reddit.com/r/ProtoStage</a></p>
+      <p><span class="meta-label">Get Started (macOS / Linux):</span> <code>brew tap ProtoStage/protostage &amp;&amp; brew install proto</code></p>
+    </div>
+  </div>
+</BaseLayout>
