@@ -15,17 +15,6 @@ export interface Project {
 
 export const featuredProjects: Project[] = [
   {
-    slug: 'protostage',
-    title: 'ProtoStage',
-    subtitle: 'Open Prototyping & Community Showcase for Designers',
-    category: 'Design Tooling, Community & AI Workflows',
-    role: 'Creator, Product Strategist & Design Technologist',
-    impactMetric: 'Free Hosting & Embeds | r/ProtoStage Community | Open Source',
-    description:
-      'Built an open, AI-friendly prototyping studio so designers can freely publish live prototypes, embed them on their own portfolios without paid memberships, gather instant critique on Reddit, and hand off cleanly to engineering.',
-    coverImage: '/images/protostage/hero-cover.jpg',
-  },
-  {
     slug: 'isotope',
     title: 'Isotope',
     subtitle: 'An Agent-Native Atomic Design System for SwiftUI',
@@ -35,17 +24,6 @@ export const featuredProjects: Project[] = [
     description:
       'Built an open-source, white-label Atomic Design System in Swift 6 with 86 components, algorithmic WCAG ColorRamps, 1:1 Figma parity, and machine-readable AI agent governance.',
     coverImage: '/images/isotope/hero-cover.png',
-  },
-  {
-    slug: 'ai-prototyping',
-    title: 'AI-Led Prototyping Systems & Async Review',
-    subtitle: 'Multi-Brand Capability, Automated Heuristics & Live Showcase Hubs',
-    category: 'DesignOps, AI Tooling & Systems Architecture',
-    role: 'Lead Design Technologist & AI Strategy Lead',
-    impactMetric: 'Quarters to Days | 2 Live Showcase Hubs',
-    description:
-      'Architected a repeatable AI-led prototyping engine across two distinct brand systems (Retail & Health100), replacing slow synchronous walkthroughs with always-on showcase hubs, automated heuristic QA, and in-context review.',
-    coverImage: '/images/ai-prototyping/fs-app-hub-home.png',
   },
   {
     slug: 'point-of-sale',
@@ -59,6 +37,17 @@ export const featuredProjects: Project[] = [
     coverImage: '/images/covers/live_02.png',
   },
   {
+    slug: 'protostage',
+    title: 'ProtoStage',
+    subtitle: 'Open Prototyping & Community Showcase for Designers',
+    category: 'Design Tooling, Community & AI Workflows',
+    role: 'Creator, Product Strategist & Design Technologist',
+    impactMetric: 'Free Hosting & Embeds | r/ProtoStage Community | Open Source',
+    description:
+      'Built an open, AI-friendly prototyping studio so designers can freely publish live prototypes, embed them on their own portfolios without paid memberships, gather instant critique on Reddit, and hand off cleanly to engineering.',
+    coverImage: '/images/protostage/hero-cover.jpg',
+  },
+  {
     slug: 'loyalty-and-strategy',
     title: 'Omnichannel Loyalty & Strategy',
     subtitle: 'CVS ExtraCare & ExtraCare Plus (80M+ Members)',
@@ -68,6 +57,17 @@ export const featuredProjects: Project[] = [
     description:
       'Led product design and conversion strategy for the nation\'s largest retail loyalty ecosystem. Built frictionless in-lane enrollment flows and in-app gamification that generated $60M in incremental margin across 80M+ active members.',
     coverImage: '/images/covers/live_01.png',
+  },
+  {
+    slug: 'ai-prototyping',
+    title: 'AI-Led Prototyping Systems & Async Review',
+    subtitle: 'Multi-Brand Capability, Automated Heuristics & Live Showcase Hubs',
+    category: 'DesignOps, AI Tooling & Systems Architecture',
+    role: 'Lead Design Technologist & AI Strategy Lead',
+    impactMetric: 'Quarters to Days | 2 Live Showcase Hubs',
+    description:
+      'Architected a repeatable AI-led prototyping engine across two distinct brand systems (Retail & Health100), replacing slow synchronous walkthroughs with always-on showcase hubs, automated heuristic QA, and in-context review.',
+    coverImage: '/images/ai-prototyping/fs-app-hub-home.png',
   },
   {
     slug: 'specialty-pharmacy',
